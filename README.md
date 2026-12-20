@@ -45,7 +45,7 @@
 
 I build **high-performance serverless systems** and **creative 3D web experiences** powered by AI. My work sits at the intersection of engineering rigor and visual craft — from LLM-orchestrated backends to WebGL particle systems that tell a story.
 
-- **AI/ML:** Client-side LLM integrations, API key rotation pools, automated generative pipelines.
+- **AI/ML:** LLM integrations through secure server-side proxies, automated generative pipelines.
 - **Frontend:** React, Three.js, React Three Fiber, GSAP, Framer Motion — immersive, scroll-driven experiences.
 - **Backend:** Firebase serverless, Node.js, webhook automation, payment integrations.
 - **DevOps:** GitHub Actions, CI/CD, cloud deployment pipelines.
@@ -102,7 +102,7 @@ A cinematic landing page with WebGL particle backgrounds, 3D card tilt effects, 
 A full-scale serverless learning portal with interactive physics simulators, AI study assistant, and automated notification pipelines.
 
 - ⚡ Real-time canvas simulators (Rotating Magnetic Fields, Transformer testing).
-- 🤖 11-key Gemini API rotation pool for quota management.
+- 🤖 AI study assistant served through a secure server-side proxy — no API keys in the client.
 - 🔔 GitHub Actions cron jobs for automated study nudges.
 
 ---
@@ -112,13 +112,13 @@ A full-scale serverless learning portal with interactive physics simulators, AI 
 > 🚧 Building in public — public demo repos & projects featured above.
 
 **Recent Focus:**
-- 🔧 Architecting serverless AI pipelines with Gemini API rotation.
+- 🔧 Architecting serverless AI pipelines with secure server-side AI proxies.
 - 🎨 Building WebGL particle systems & camera splines with Three.js & React Three Fiber.
 - ⚡ Automating study nudges via GitHub Actions & Firebase Cloud Messaging.
 
 **Contribution Goals:**
 - [x] Yugala 3D interactive studio experience.
-- [ ] Open-source Gemini key rotation manager.
+- [ ] Open-source contributions: EPUB reader improvements and Telugu localization.
 - [ ] Public VYAVA landing clone (sanitized).
 - [ ] Interactive EE simulators repo.
 - [ ] React 3D component library.
